@@ -9,6 +9,7 @@
 <meta name="description" content="Free Kenyan tools — calculate PAYE, NHIF, NSSF deductions, estimate KRA tax, track Chama savings & plan farm costs. No sign-up needed.">
 <meta name="keywords" content="Kenya payroll calculator, PAYE calculator Kenya, KRA tax calculator, NHIF NSSF calculator, Chama tracker Kenya, farm input cost calculator Kenya, net salary Kenya, Kenya tax estimator, mshahara calculator, KRA PAYE 2024, loan calculator Kenya, VAT calculator Kenya, currency converter Kenya">
 <meta name="author" content="GrowBiz Kenya">
+<meta name="google-site-verification" content="qeNQN98N8t2niljisTzGl9IzKBIAWAuZNl63XmzxRLo">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0a0f0d">
 <link rel="canonical" href="https://zanazakenya.vercel.app/">
@@ -764,14 +765,17 @@ select option{background:var(--surface2);}
   <div class="bn-item" onclick="showPage('payroll')"><div class="bn-icon">💼</div><div class="bn-label">Payroll</div></div>
   <div class="bn-item" onclick="showPage('kra')"><div class="bn-icon">🏛️</div><div class="bn-label">KRA</div></div>
   <div class="bn-item" onclick="showPage('chama')"><div class="bn-icon">🤝</div><div class="bn-label">Chama</div></div>
+  <div class="bn-item" onclick="showPage('agri')"><div class="bn-icon">🌾</div><div class="bn-label">Agri</div></div>
   <div class="bn-item" onclick="showPage('loan')"><div class="bn-icon">🏦</div><div class="bn-label">Loan</div></div>
   <div class="bn-item" onclick="showPage('forex')"><div class="bn-icon">💱</div><div class="bn-label">Forex</div></div>
 </div>
 
 <!-- GROWBIZ FOOTER -->
 <div class="growbiz-footer">
-  <div class="gf-brand"><span class="gf-dot"></span>GrowBiz Kenya</div>
-  <div class="gf-sub">Operate Smarter. Grow Digitally. — <a href="https://growbiz-landing.vercel.app" style="color:var(--green-dim)">growbiz-landing.vercel.app</a></div>
+  <a href="https://growbiz-landing.vercel.app" target="_blank" style="text-decoration:none">
+    <div class="gf-brand"><span class="gf-dot"></span>Powered by GrowBiz</div>
+    <div class="gf-sub">Operate Smarter. Grow Digitally. — growbiz-landing.vercel.app</div>
+  </a>
 </div>
 
 </div><!-- /wrapper -->
@@ -894,7 +898,7 @@ function showPage(id) {
   const idx = pages.indexOf(id);
   if(navBtns[idx]) navBtns[idx].classList.add('active');
   const bnItems = document.querySelectorAll('.bn-item');
-  const bnPages = ['home','payroll','kra','chama','loan','forex'];
+  const bnPages = ['home','payroll','kra','chama','agri','loan','forex'];
   const bnIdx = bnPages.indexOf(id);
   if(bnIdx>=0&&bnItems[bnIdx]) bnItems[bnIdx].classList.add('active');
   if(id==='history') renderHistory();
